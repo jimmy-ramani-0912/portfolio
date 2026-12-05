@@ -13,7 +13,7 @@ export const HeroInnerContainer = styled.div`
   width: 100%;
   max-width: 1200px;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: clamp(32px, 5vw, 64px);
   @media (max-width: 960px) {

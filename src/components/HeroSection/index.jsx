@@ -24,7 +24,7 @@ import {
 } from "./HeroStyle";
 import { Bio, experiences, projects } from "../../data/constants";
 
-const HeroImg = `${import.meta.env.BASE_URL}me-hero.webp`;
+const HeroImg = `${import.meta.env.BASE_URL}mine.png`;
 const Typewriter = lazy(() => import("typewriter-effect"));
 
 const uniqueProjects = new Set(projects.map((p) => p.title)).size;
@@ -83,8 +83,8 @@ const HeroSection = () => (
             <Img
               src={HeroImg}
               alt={Bio.name}
-              width="640"
-              height="640"
+              width="3840"
+              height="3840"
               fetchpriority="high"
               decoding="async"
             />
