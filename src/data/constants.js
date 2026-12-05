@@ -360,6 +360,50 @@ export const education = [
 
 export const projects = [
   {
+    id: 36,
+    title: "VK Sound CRM",
+    date: "2026",
+    description: `Internal CRM for managing VK Sound installation projects, with secure staff login for authorized internal use.`,
+    image:
+      img("vk-sound-crm.webp"),
+    tags: ["CRM", "Web App", "Dashboard"],
+    category: "web app",
+    webapp: "https://crm.audiodistrict.in/",
+  },
+  {
+    id: 35,
+    title: "Monk Audio",
+    date: "2026",
+    description: `Marketing website for Monk Technologies showcasing professional loudspeakers, DSP and immersive audio systems for auditoriums, venues and public spaces.`,
+    image:
+      img("monk-audio.webp"),
+    tags: ["Website", "Audio", "SEO"],
+    category: "web app",
+    webapp: "https://monkaudio.com/",
+  },
+  {
+    id: 34,
+    title: "Snyder Audio",
+    date: "2026",
+    description: `Product website for Snyder Audio's home theater, in-wall, ceiling and outdoor speakers and subwoofers, organised by product series.`,
+    image:
+      img("snyder-audio.webp"),
+    tags: ["Website", "Audio", "SEO"],
+    category: "web app",
+    webapp: "https://snyderaudio.com/",
+  },
+  {
+    id: 33,
+    title: "Frontier AV",
+    date: "2026",
+    description: `Audio and video e-commerce store in India for home theatre, hi-fi, headphones, turntables and video, browsable by brand.`,
+    image:
+      img("frontier-av.webp"),
+    tags: ["E-commerce", "Web App", "SEO"],
+    category: "web app",
+    webapp: "https://frontierav.in/",
+  },
+  {
     id: 32,
     title: "First Decacorn",
     date: "May 2026",
