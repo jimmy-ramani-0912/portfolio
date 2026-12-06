@@ -1,4 +1,4 @@
-import{q as a,u as m,c as f,d as u,r as n,f as h,i as w,g as b,j as e,b as j}from"./index-C6PXBdND.js";import{B as v}from"./BlogCards-B8YgrDsM.js";import B from"./index-Bo-iSokV.js";import"./mixins-BSiCUec3.js";import"./Modal-DPgIOkJh.js";const p=a.div`
+import{q as a,u as m,c as f,d as u,r as n,f as h,i as w,g as b,j as e,b as j}from"./index-C7MXZQ3n.js";import{B as v}from"./BlogCards-CIkZXfgY.js";import B from"./index-q9klE_1r.js";import"./mixins-sTGpUW9i.js";import"./Modal-C1dJI_eb.js";const p=a.div`
   color: ${({theme:t})=>t.text_primary};
   background-color: ${({theme:t})=>t.bg};
   width: 100%;
@@ -59,4 +59,4 @@ import{q as a,u as m,c as f,d as u,r as n,f as h,i as w,g as b,j as e,b as j}fro
     font-size: 16px;
   }
 `;function _(){var c;const t=m(),l=f(),{slug:r}=u(),i=n.useMemo(()=>{var o;return(o=l.state)!=null&&o.blog?l.state.blog:h(r)},[r,(c=l.state)==null?void 0:c.blog]);n.useEffect(()=>{if(!i||!w(r))return;const o=b(i);o!==`/portfolio/blogs/${r}`&&t(o,{replace:!0,state:l.state})},[i,r,t,l.state]);const[s,d]=n.useState({state:!1,blog:null});return i?e.jsxs(p,{children:[e.jsx("article",{children:e.jsx(y,{dangerouslySetInnerHTML:{__html:i.HTML}})}),e.jsxs(C,{children:[e.jsx(x,{children:"Latest Blogs"}),e.jsx(M,{children:j.filter(o=>o.id!==i.id).slice(0,5).map(o=>e.jsx(v,{blog:o,openModal:s,setOpenModal:d},o.id))}),e.jsx(g,{onClick:()=>{t("/portfolio/blogs")},children:"View All"})]}),s.state&&e.jsx(B,{openBlogModal:s,setOpenBlogModal:d})]}):e.jsxs(p,{children:[e.jsx(x,{children:"Blog not found"}),e.jsx(g,{onClick:()=>{t("/portfolio/blogs")},children:"Back to Blogs"})]})}export{p as Body,C as CardContainer,M as Cards,y as HtmlData,x as Title,g as ViewAll,_ as default};
-//# sourceMappingURL=BlogDetail-DH149L4k.js.map
+//# sourceMappingURL=BlogDetail-Cnbrr9t8.js.map

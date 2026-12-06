@@ -1,4 +1,4 @@
-import{q as i,h as p,j as t}from"./index-C6PXBdND.js";import{s as d}from"./sectionStyles-BgG7o1GH.js";import{g as x,f as c}from"./mixins-BSiCUec3.js";const _=i.section`
+import{q as i,h as p,j as t}from"./index-C7MXZQ3n.js";import{s as d}from"./sectionStyles-DRfphzqj.js";import{g as x,f as c}from"./mixins-sTGpUW9i.js";const _=i.section`
   position: relative;
   z-index: 1;
   display: flex;
@@ -215,4 +215,4 @@ import{q as i,h as p,j as t}from"./index-C6PXBdND.js";import{s as d}from"./secti
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
   border: 3px solid ${({theme:e})=>e.glassCardBorder};
 `,G=({project:e,setOpenModal:n})=>{var o,s;const l=p(),a=()=>{n({state:!0,project:e})};return t.jsxs(m,{...l,tabIndex:0,role:"button",onClick:a,onKeyDown:r=>{(r.key==="Enter"||r.key===" ")&&(r.preventDefault(),a())},children:[t.jsx(g,{src:e.image,alt:`${e.title} project preview`,loading:"lazy",decoding:"async"}),t.jsx(f,{children:(o=e.tags)==null?void 0:o.map(r=>t.jsx(h,{children:r},r))}),t.jsxs(w,{children:[t.jsx(u,{children:e.title}),t.jsx(b,{children:e.date}),t.jsx(v,{children:e.description})]}),((s=e.member)==null?void 0:s.length)>0&&t.jsx(y,{children:e.member.map(r=>t.jsx($,{src:r.img,alt:`${e.title} team member`},r.img))})]})};export{q as C,E as D,j as E,S as H,D as I,G as P,T as S,B as T,A as V,H as a,P as b,I as c,_ as d};
-//# sourceMappingURL=ProjectCards-D9-oh8dp.js.map
+//# sourceMappingURL=ProjectCards-DfG_xEIi.js.map

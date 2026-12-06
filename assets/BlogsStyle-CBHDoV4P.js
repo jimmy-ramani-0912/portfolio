@@ -1,4 +1,4 @@
-import{q as t}from"./index-C6PXBdND.js";import"./sectionStyles-BgG7o1GH.js";const n=t.section`
+import{q as t}from"./index-C7MXZQ3n.js";import"./sectionStyles-DRfphzqj.js";const n=t.section`
   position: relative;
   z-index: 1;
   display: flex;
@@ -82,4 +82,4 @@ import{q as t}from"./index-C6PXBdND.js";import"./sectionStyles-BgG7o1GH.js";cons
     border-radius: 4px;
   }
 `;export{c as C,l as D,s as E,m as H,r as I,o as S,p as T,x as V,n as a};
-//# sourceMappingURL=BlogsStyle-DAY6-z3R.js.map
+//# sourceMappingURL=BlogsStyle-CBHDoV4P.js.map

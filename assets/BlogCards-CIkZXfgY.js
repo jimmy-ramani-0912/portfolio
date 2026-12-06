@@ -1,4 +1,4 @@
-import{u as c,h as p,Z as x,j as t,q as i,g as l}from"./index-C6PXBdND.js";import{g as f}from"./mixins-BSiCUec3.js";const m=i.div`
+import{u as c,h as p,Z as x,j as t,q as i,g as l}from"./index-C7MXZQ3n.js";import{g as f}from"./mixins-sTGpUW9i.js";const m=i.div`
   width: 100%;
   max-width: none;
   min-height: 340px;
@@ -52,4 +52,4 @@ import{u as c,h as p,Z as x,j as t,q as i,g as l}from"./index-C6PXBdND.js";impor
   text-align: left;
   color: ${({theme:e})=>e.text_secondary};
 `,k=({blog:e,setOpenModal:a})=>{const n=c(),o=p(),s=()=>{e!=null&&e.pdfUrl?a({state:!0,blog:e}):n(l(e),{state:{blog:e}})},d=e!=null&&e.title?`${x(e.title)} cover image`:"Blog cover image";return t.jsxs(m,{...o,tabIndex:0,role:"button",onClick:s,onKeyDown:r=>{(r.key==="Enter"||r.key===" ")&&(r.preventDefault(),s())},children:[t.jsx(h,{src:e==null?void 0:e.image,alt:d,loading:"lazy",decoding:"async"}),t.jsxs(u,{children:[t.jsx(v,{children:e==null?void 0:e.title}),t.jsx(w,{children:e==null?void 0:e.date})]})]})};export{k as B};
-//# sourceMappingURL=BlogCards-B8YgrDsM.js.map
+//# sourceMappingURL=BlogCards-CIkZXfgY.js.map
