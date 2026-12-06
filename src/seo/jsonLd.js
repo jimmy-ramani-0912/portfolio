@@ -19,6 +19,7 @@ export const buildPersonSchema = () => ({
   "@type": "Person",
   "@id": `${SITE_URL}/#person`,
   name: AUTHOR_NAME,
+  alternateName: ["jim_y0912", `${AUTHOR_NAME} Instagram`, "@jim_y0912"],
   url: `${SITE_URL}/`,
   image: DEFAULT_OG_IMAGE,
   jobTitle: ROLES_LABEL,

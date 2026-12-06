@@ -120,8 +120,9 @@ function Footer() {
           <SocialMediaIcon
             href={Bio.insta}
             target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Instagram"
+            rel="me noopener noreferrer"
+            aria-label="Jimmy Ramani on Instagram (@jim_y0912)"
+            title="Jimmy Ramani on Instagram (@jim_y0912)"
           >
             <InstagramIcon />
           </SocialMediaIcon>

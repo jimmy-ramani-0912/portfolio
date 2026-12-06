@@ -45,6 +45,8 @@ export const KEYWORDS = [
   "Portfolio",
   "Web Developer",
   "India",
+  "Jimmy Ramani Instagram",
+  "jim_y0912",
   ...skillNames.slice(0, 24),
 ]
   .filter(Boolean)
