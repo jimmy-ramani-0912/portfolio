@@ -360,10 +360,45 @@ export const education = [
 
 export const projects = [
   {
+    id: 37,
+    title: "Nourishing Kothare",
+    date: "2026",
+    description: `Pantry and kitchen inventory app to track stock, expiry dates and groceries, discover recipes, and get grocery reminders and expiry alerts. Live on Android and iOS.
+
+▪ Pantry inventory tracking
+
+▪ Expiry alerts and grocery reminders
+
+▪ Recipe discovery from what you have in stock`,
+    image:
+      img("nourishing-kothare.webp"),
+    tags: ["Mobile App", "Android", "iOS"],
+    category: "mobile app",
+    android:
+      "https://play.google.com/store/apps/details?id=com.app.nourishing_kothare&hl=en",
+    ios: "https://apps.apple.com/in/app/nourishing-kothare/id6777014001",
+  },
+  {
     id: 36,
     title: "VK Sound CRM",
     date: "2026",
-    description: `Internal CRM for managing VK Sound installation projects, with secure staff login for authorized internal use.`,
+    description: `Internal software tool for VK Sound that runs full company management from one place. Built for authorized internal use with secure staff login.
+
+▪ Leads management
+
+▪ User management
+
+▪ Product management
+
+▪ Project management
+
+▪ Contracts
+
+▪ Payments
+
+▪ Backups
+
+▪ Activity log`,
     image:
       img("vk-sound-crm.webp"),
     tags: ["CRM", "Web App", "Dashboard"],

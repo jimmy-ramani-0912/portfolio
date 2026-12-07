@@ -263,11 +263,21 @@ const index = ({ openModal, setOpenModal }) => {
                 </Members>
               </>
             )}
-            {(project?.github || project?.webapp) && (
+            {(project?.github || project?.webapp || project?.android || project?.ios) && (
               <ButtonGroup>
                 {project?.github && (
                   <Button dull href={project.github} target="new">
                     View Code
+                  </Button>
+                )}
+                {project?.android && (
+                  <Button href={project.android} target="new">
+                    Google Play
+                  </Button>
+                )}
+                {project?.ios && (
+                  <Button href={project.ios} target="new">
+                    App Store
                   </Button>
                 )}
                 {project?.webapp && (
